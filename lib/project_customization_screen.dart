@@ -819,7 +819,7 @@ class _ProjectCustomizationScreenState
           // Ações diretas - só aparecem quando selecionado
           if (isSelected)
             Container(
-              padding: const EdgeInsets.all(12),
+              padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 2),
               decoration: BoxDecoration(
                 color: Colors.grey[50],
                 borderRadius: const BorderRadius.only(
@@ -837,15 +837,15 @@ class _ProjectCustomizationScreenState
                       _editProject();
                     },
                     child: Container(
-                      padding: const EdgeInsets.all(8),
+                      padding: const EdgeInsets.all(2),
                       decoration: BoxDecoration(
                         color: Colors.blue,
-                        borderRadius: BorderRadius.circular(8),
+                        borderRadius: BorderRadius.circular(3),
                       ),
                       child: const Icon(
                         Icons.edit,
                         color: Colors.white,
-                        size: 16,
+                        size: 8,
                       ),
                     ),
                   ),
@@ -857,15 +857,15 @@ class _ProjectCustomizationScreenState
                       _deleteProject();
                     },
                     child: Container(
-                      padding: const EdgeInsets.all(8),
+                      padding: const EdgeInsets.all(2),
                       decoration: BoxDecoration(
                         color: Colors.red,
-                        borderRadius: BorderRadius.circular(8),
+                        borderRadius: BorderRadius.circular(3),
                       ),
                       child: const Icon(
                         Icons.delete,
                         color: Colors.white,
-                        size: 16,
+                        size: 8,
                       ),
                     ),
                   ),
@@ -877,15 +877,15 @@ class _ProjectCustomizationScreenState
                       _showProjectDetails(project);
                     },
                     child: Container(
-                      padding: const EdgeInsets.all(8),
+                      padding: const EdgeInsets.all(2),
                       decoration: BoxDecoration(
                         color: Colors.green,
-                        borderRadius: BorderRadius.circular(8),
+                        borderRadius: BorderRadius.circular(3),
                       ),
                       child: const Icon(
                         Icons.visibility,
                         color: Colors.white,
-                        size: 16,
+                        size: 8,
                       ),
                     ),
                   ),
@@ -979,13 +979,13 @@ class _ProjectCustomizationScreenState
     
     if (isDesktop) {
       crossAxisCount = (screenWidth / 300).floor().clamp(3, 6); // Entre 3 e 6 colunas
-      childAspectRatio = 0.7; // Cards mais quadrados
+      childAspectRatio = 1.0; // Cards ainda mais altos
     } else if (isTablet) {
       crossAxisCount = 3; // 3 colunas para tablet
-      childAspectRatio = 0.65;
+      childAspectRatio = 0.95;
     } else {
       crossAxisCount = 2; // 2 colunas para mobile
-      childAspectRatio = 0.65;
+      childAspectRatio = 0.95;
     }
     
     return GridView.builder(

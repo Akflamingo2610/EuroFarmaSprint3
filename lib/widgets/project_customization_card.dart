@@ -71,7 +71,7 @@ class ProjectCustomizationCard extends StatelessWidget {
           ],
         ),
         child: Padding(
-          padding: const EdgeInsets.all(12.0),
+          padding: const EdgeInsets.all(4.0),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             mainAxisSize: MainAxisSize.min,
@@ -79,8 +79,8 @@ class ProjectCustomizationCard extends StatelessWidget {
               // Logo circular com ícone da categoria
               Center(
                 child: Container(
-                  width: 50,
-                  height: 50,
+                  width: 28,
+                  height: 28,
                   decoration: BoxDecoration(
                     gradient: LinearGradient(
                       begin: Alignment.topLeft,
@@ -93,8 +93,8 @@ class ProjectCustomizationCard extends StatelessWidget {
                     boxShadow: [
                       BoxShadow(
                         color: Colors.black.withOpacity(0.2),
-                        blurRadius: 6,
-                        offset: const Offset(0, 2),
+                        blurRadius: 1,
+                        offset: const Offset(0, 1),
                       ),
                     ],
                   ),
@@ -102,12 +102,12 @@ class ProjectCustomizationCard extends StatelessWidget {
                     child: Icon(
                       _getCategoryIcon(project.category),
                       color: Colors.white,
-                      size: 24,
+                      size: 14,
                     ),
                   ),
                 ),
               ),
-              const SizedBox(height: 8),
+              const SizedBox(height: 3),
 
               // Categoria
               Center(
@@ -115,16 +115,16 @@ class ProjectCustomizationCard extends StatelessWidget {
                   project.category,
                   style: const TextStyle(
                     color: Colors.white,
-                    fontSize: 12,
+                    fontSize: 8,
                     fontWeight: FontWeight.bold,
-                    letterSpacing: 0.5,
+                    letterSpacing: 0.1,
                   ),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                 ),
               ),
 
-              const SizedBox(height: 4),
+              const SizedBox(height: 2),
 
               // Nome do projeto
               Center(
@@ -132,7 +132,7 @@ class ProjectCustomizationCard extends StatelessWidget {
                   project.name,
                   style: TextStyle(
                     color: Colors.grey[300],
-                    fontSize: 11,
+                    fontSize: 7,
                     fontWeight: FontWeight.w600,
                   ),
                   maxLines: 1,
@@ -140,14 +140,14 @@ class ProjectCustomizationCard extends StatelessWidget {
                 ),
               ),
 
-              const SizedBox(height: 8),
+              const SizedBox(height: 3),
 
               // Container com informações
               Container(
-                padding: const EdgeInsets.all(8),
+                padding: const EdgeInsets.all(3),
                 decoration: BoxDecoration(
                   color: Colors.black.withOpacity(0.3),
-                  borderRadius: BorderRadius.circular(8),
+                  borderRadius: BorderRadius.circular(3),
                   border: Border.all(
                     color: Colors.white.withOpacity(0.1),
                     width: 1,
@@ -161,13 +161,13 @@ class ProjectCustomizationCard extends StatelessWidget {
                       children: [
                         Row(
                           children: [
-                            Icon(Icons.star, color: Colors.amber, size: 12),
-                            const SizedBox(width: 4),
+                            Icon(Icons.star, color: Colors.amber, size: 7),
+                            const SizedBox(width: 1),
                             Text(
                               project.rating.toStringAsFixed(1),
                               style: const TextStyle(
                                 color: Colors.white,
-                                fontSize: 10,
+                                fontSize: 6,
                                 fontWeight: FontWeight.bold,
                               ),
                             ),
@@ -175,13 +175,13 @@ class ProjectCustomizationCard extends StatelessWidget {
                         ),
                         Row(
                           children: [
-                            Icon(Icons.touch_app, color: Colors.purple, size: 12),
-                            const SizedBox(width: 4),
+                            Icon(Icons.touch_app, color: Colors.purple, size: 7),
+                            const SizedBox(width: 1),
                             Text(
                               '${project.interactions}',
                               style: const TextStyle(
                                 color: Colors.white,
-                                fontSize: 10,
+                                fontSize: 6,
                                 fontWeight: FontWeight.bold,
                               ),
                             ),
@@ -190,14 +190,14 @@ class ProjectCustomizationCard extends StatelessWidget {
                       ],
                     ),
                     
-                    const SizedBox(height: 6),
+                    const SizedBox(height: 2),
                     
                     // Status
                     Container(
-                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+                      padding: const EdgeInsets.symmetric(horizontal: 3, vertical: 1),
                       decoration: BoxDecoration(
                         color: _getStatusColor().withOpacity(0.2),
-                        borderRadius: BorderRadius.circular(12),
+                        borderRadius: BorderRadius.circular(4),
                         border: Border.all(
                           color: _getStatusColor(),
                           width: 1,
@@ -207,19 +207,19 @@ class ProjectCustomizationCard extends StatelessWidget {
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           Container(
-                            width: 6,
-                            height: 6,
+                            width: 2,
+                            height: 2,
                             decoration: BoxDecoration(
                               color: _getStatusColor(),
                               shape: BoxShape.circle,
                             ),
                           ),
-                          const SizedBox(width: 6),
+                          const SizedBox(width: 2),
                           Text(
                             project.status,
                             style: TextStyle(
                               color: _getStatusColor(),
-                              fontSize: 9,
+                              fontSize: 5,
                               fontWeight: FontWeight.w600,
                             ),
                           ),
@@ -231,52 +231,6 @@ class ProjectCustomizationCard extends StatelessWidget {
               ),
 
               const Spacer(),
-
-              // Botão Escolher Projeto
-              GestureDetector(
-                onTap: onTap,
-                child: Container(
-                  width: double.infinity,
-                  height: 32,
-                  decoration: BoxDecoration(
-                    gradient: LinearGradient(
-                      colors: isSelected 
-                          ? [Colors.red[400]!, Colors.red[600]!]
-                          : [Colors.green[400]!, Colors.green[600]!],
-                    ),
-                    borderRadius: BorderRadius.circular(12),
-                    boxShadow: [
-                      BoxShadow(
-                        color: (isSelected ? Colors.red : Colors.green).withOpacity(0.3),
-                        blurRadius: 6,
-                        offset: const Offset(0, 2),
-                      ),
-                    ],
-                  ),
-                  child: Center(
-                    child: Row(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        Icon(
-                          isSelected ? Icons.close : Icons.check,
-                          color: Colors.white,
-                          size: 14,
-                        ),
-                        const SizedBox(width: 4),
-                        Text(
-                          isSelected ? 'Selecionado' : 'Escolher Projeto',
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 10,
-                            fontWeight: FontWeight.bold,
-                            letterSpacing: 0.3,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-              ),
             ],
           ),
         ),

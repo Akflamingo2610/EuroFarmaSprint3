@@ -1,315 +1,240 @@
-# 🚀 Sprint 3 - Sistema de Gestão de Projetos
+# 🚀 Challenge Vision - Gestão Inteligente de Projetos
 
-## 📋 Descrição
+<div align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white" alt="iOS">
+</div>
 
-Sistema completo de gestão de projetos desenvolvido em Flutter com integração Firebase, oferecendo uma interface moderna e intuitiva para gerenciar projetos corporativos com funcionalidades avançadas de análise e acompanhamento.
+## 📋 Sobre o Projeto
 
-## ✨ Funcionalidades Principais
+O **Challenge Vision** é uma aplicação mobile desenvolvida em Flutter para gestão inteligente de projetos. A aplicação permite que usuários criem, organizem e acompanhem seus projetos de forma intuitiva, com recursos avançados de categorização, filtros e sincronização em nuvem.
 
-### 🔐 Autenticação
-- **Login seguro** com Firebase Authentication
-- **Logout** com limpeza de sessão
-- **Gerenciamento de usuários** integrado
-
-### 🏠 Tela Inicial (Home)
-- **Bem-vindo** personalizado
-- **Carrossel automático** de projetos
-- **Botão flutuante** do ChallengeBot (arrastável)
-- **Sincronização** com Firebase
-- **Menu lateral** de perfil do usuário
-
-### 🤖 ChallengeBot - Assistente Inteligente
-- **Interface de chat** moderna e responsiva
-- **Análise de projetos** com insights personalizados
-- **Integração com Gemini AI** para respostas inteligentes
-- **Design otimizado** com cores contrastantes
-- **Histórico de conversas** persistente
-
-### 📊 Área de Projetos
-- **Visualização em grid** dos projetos
-- **Filtros avançados** expansíveis:
-  - Categoria (Inovação, Pesquisa, Desenvolvimento, Melhoria)
-  - Status (Em Andamento, Finalizado, Pendente, Cancelado)
-  - Data estimada (Mais Próxima, Mais Distante, Recente, Antiga)
-  - **Favoritos** (projetos marcados como favoritos)
-- **Busca inteligente** por nome, descrição e tecnologia
-- **Ações diretas** nos cards (Editar, Deletar, Ver Detalhes)
-- **Seleção múltipla** de projetos
-
-### 📋 Detalhamento de Projetos
-- **Visão completa** do projeto selecionado
-- **Insights do ChallengeBot** baseados no status real
-- **Informações detalhadas**:
-  - Status atual com cores dinâmicas
-  - Responsável e área responsável
-  - Tecnologia utilizada
-  - Datas de conclusão e críticas
-  - Descrição completa
-- **Design profissional** com cards organizados
-
-### 🎨 Interface e UX
-- **Design moderno** com paleta preto/branco/cinza
-- **Animações suaves** e transições
-- **Responsividade** para diferentes tamanhos de tela
-- **Navegação intuitiva** com bottom navigation
-- **Feedback visual** para todas as ações
+### 🎯 Objetivo Principal
+Facilitar a gestão de projetos através de uma interface moderna e funcionalidades inteligentes, permitindo que usuários organizem suas ideias e projetos de forma eficiente.
 
 ## 🛠️ Tecnologias Utilizadas
 
-### Frontend
-- **Flutter 3.8.0+** - Framework principal
+### **Frontend (Mobile)**
+- **Flutter 3.29.2** - Framework de desenvolvimento mobile multiplataforma
 - **Dart** - Linguagem de programação
-- **Material Design** - Design system
+- **Material Design** - Design system do Google
 
-### Backend e Armazenamento
+### **Backend & Serviços**
 - **Firebase Authentication** - Autenticação de usuários
-- **Cloud Firestore** - Banco de dados em tempo real
-- **Hive** - Armazenamento local offline
-- **Shared Preferences** - Configurações do usuário
+- **Cloud Firestore** - Banco de dados NoSQL em nuvem
+- **Firebase Core** - Serviços base do Firebase
 
-### Integrações
-- **Gemini AI** - Assistente inteligente via API
-- **HTTP** - Comunicação com APIs externas
-- **Path Provider** - Gerenciamento de arquivos
-- **Share Plus** - Compartilhamento de dados
+### **Armazenamento Local**
+- **Hive** - Banco de dados local NoSQL para Flutter
+- **Hive Flutter** - Integração do Hive com Flutter
 
-## 📱 Telas do Sistema
+### **Outras Dependências**
+- **fl_chart** - Gráficos e visualizações
+- **share_plus** - Compartilhamento de conteúdo
+- **json_annotation** - Anotações para serialização JSON
+- **build_runner** - Geração de código
 
-### 1. **Tela de Login**
-- Autenticação segura
-- Validação de campos
-- Feedback de erros
+## 📱 Funcionalidades
 
-### 2. **Tela Inicial (Home)**
-- Carrossel de projetos com scroll automático
-- Botão flutuante do ChallengeBot
-- Menu de perfil lateral
-- Sincronização com Firebase
+### 🔐 **Autenticação**
+- Login com email e senha
+- Registro de novos usuários
+- Recuperação de senha
+- Tela de splash com animação da logo
 
-### 3. **ChallengeBot**
-- Interface de chat moderna
-- Integração com IA
-- Análise de projetos
-- Histórico de conversas
+### 📊 **Gestão de Projetos**
+- **Criação de Projetos**: Nome, categoria, descrição, status
+- **Categorias**: Inovação, Pesquisa, Desenvolvimento, Melhoria
+- **Status**: Pendente, Em Andamento, Finalizado, Cancelado
+- **Sistema de Rating**: Avaliação de 1 a 5 estrelas
+- **Favoritos**: Marcar projetos como favoritos
 
-### 4. **Área de Projetos**
-- Grid de projetos
-- Filtros avançados
-- Busca inteligente
-- Ações diretas nos cards
+### 🔍 **Filtros e Busca**
+- Busca por nome do projeto
+- Filtro por categoria
+- Filtro por status
+- Filtro por favoritos
+- Ordenação por data
 
-### 5. **Detalhamento de Projeto**
-- Visão completa do projeto
-- Insights inteligentes
-- Informações organizadas
-- Design profissional
+### 🎨 **Interface**
+- Design moderno e responsivo
+- Animações suaves e elegantes
+- Tema escuro/claro
+- Interface intuitiva
 
-## 🚀 Instalação e Configuração
+### ☁️ **Sincronização**
+- Sincronização automática com Firebase
+- Armazenamento local com Hive
+- Backup em nuvem
+- Funcionamento offline
 
-### Pré-requisitos
-- Flutter SDK 3.8.0 ou superior
-- Dart SDK
-- Android Studio / VS Code
-- Conta Firebase configurada
+## 🏗️ Arquitetura do Projeto
 
-### 1. Clone o repositório
-```bash
-git clone [URL_DO_REPOSITORIO]
-cd sprint_3
+```
+lib/
+├── main.dart                    # Ponto de entrada da aplicação
+├── models/                      # Modelos de dados
+│   ├── project.dart            # Modelo do projeto
+│   └── project.g.dart          # Código gerado pelo build_runner
+├── services/                    # Serviços da aplicação
+│   ├── auth_service.dart       # Serviço de autenticação
+│   ├── firebase_service.dart   # Serviço do Firebase
+│   ├── project_storage_service.dart # Serviço de armazenamento
+│   ├── ai_knowledge_service.dart    # Serviço de IA
+│   ├── ai_prompt_service.dart       # Serviço de prompts
+│   ├── cloud_sync_service.dart      # Sincronização em nuvem
+│   └── conversation_history_service.dart # Histórico de conversas
+├── screens/                     # Telas da aplicação
+│   ├── home_screen.dart        # Tela principal
+│   ├── login_screen.dart       # Tela de login
+│   ├── add_project_screen.dart # Adicionar projeto
+│   ├── edit_project_screen.dart # Editar projeto
+│   ├── project_details_screen.dart # Detalhes do projeto
+│   ├── project_customization_screen.dart # Customização de projetos
+│   ├── challenge_bot_screen.dart # Tela do bot de desafios
+│   └── splash_screen.dart      # Tela de splash
+├── widgets/                     # Componentes reutilizáveis
+│   ├── project_card.dart       # Card de projeto
+│   ├── project_carousel.dart   # Carrossel de projetos
+│   ├── project_search_bar.dart # Barra de busca
+│   ├── draggable_chatbot_button.dart # Botão do chatbot
+│   ├── profile_drawer.dart     # Menu lateral
+│   └── ...                     # Outros widgets
+└── config/                      # Configurações
+    └── ai_config.dart          # Configurações de IA
 ```
 
-### 2. Instale as dependências
+## 🚀 Como Executar o Projeto
+
+### **Pré-requisitos**
+- Flutter SDK 3.29.2 ou superior
+- Dart SDK
+- Android Studio ou VS Code
+- Conta no Firebase
+- Dispositivo Android/iOS ou emulador
+
+### **1. Clone o Repositório**
+```bash
+git clone https://github.com/seu-usuario/challenge-vision.git
+cd challenge-vision
+```
+
+### **2. Instale as Dependências**
 ```bash
 flutter pub get
 ```
 
-### 3. Configure o Firebase
-- Adicione o arquivo `google-services.json` na pasta `android/app/`
-- Configure o `firebase_options.dart` com suas credenciais
+### **3. Configure o Firebase**
 
-### 4. Gere os adapters do Hive
-```bash
-flutter packages pub run build_runner build
-```
+#### **3.1. Crie um Projeto no Firebase**
+1. Acesse [Firebase Console](https://console.firebase.google.com/)
+2. Clique em "Adicionar projeto"
+3. Siga as instruções para criar o projeto
 
-### 5. Execute o projeto
+#### **3.2. Configure a Autenticação**
+1. No Firebase Console, vá para "Authentication"
+2. Clique em "Começar"
+3. Na aba "Sign-in method", habilite "Email/Password"
+
+#### **3.3. Configure o Firestore**
+1. No Firebase Console, vá para "Firestore Database"
+2. Clique em "Criar banco de dados"
+3. Escolha "Começar no modo de teste"
+
+#### **3.4. Configure os Arquivos de Configuração**
+
+**Android (`android/app/google-services.json`):**
+1. No Firebase Console, vá para "Configurações do projeto"
+2. Na seção "Seus apps", clique no ícone Android
+3. Digite o nome do pacote: `com.example.sprint_3`
+4. Baixe o arquivo `google-services.json`
+5. Coloque o arquivo em `android/app/`
+
+**iOS (`ios/Runner/GoogleService-Info.plist`):**
+1. No Firebase Console, vá para "Configurações do projeto"
+2. Na seção "Seus apps", clique no ícone iOS
+3. Digite o ID do pacote: `com.example.sprint_3`
+4. Baixe o arquivo `GoogleService-Info.plist`
+5. Coloque o arquivo em `ios/Runner/`
+
+### **4. Execute o Projeto**
+
+#### **Android:**
 ```bash
 flutter run
 ```
 
-## 📦 Geração de APK
-
-### APK de Debug (para testes)
+#### **iOS:**
 ```bash
-flutter build apk --debug
+flutter run -d ios
 ```
 
-### APK de Release (para produção)
-```bash
-flutter build apk --release
-```
+#### **Para Demonstração na Banca (iOS):**
+Para apresentar o projeto na banca usando iOS gratuito por 7 dias:
 
-### APK Universal (todas as arquiteturas)
-```bash
-flutter build apk --release
-```
+1. **Instale o Xcode** (disponível na Mac App Store)
+2. **Configure uma conta Apple ID gratuita:**
+   - Abra o Xcode
+   - Vá em Preferences > Accounts
+   - Adicione sua Apple ID
+3. **Execute no simulador iOS:**
+   ```bash
+   flutter run -d ios
+   ```
+4. **Ou conecte um dispositivo iOS físico** e execute:
+   ```bash
+   flutter run -d [device-id]
+   ```
 
-### APK com Split por Arquitetura (menor tamanho)
-```bash
-flutter build apk --split-per-abi --release
-```
+## 📊 APIs e Serviços Externos
 
-## 🏗️ Estrutura do Projeto
+### **Firebase Services**
+- **Authentication API**: Gerenciamento de usuários
+- **Firestore API**: Banco de dados em tempo real
+- **Firebase Hosting**: Hospedagem (futuro)
 
-```
-lib/
-├── main.dart                          # Ponto de entrada da aplicação
-├── login_screen.dart                  # Tela de login
-├── home_screen.dart                   # Tela inicial
-├── project_customization_screen.dart  # Área de projetos
-├── add_project_screen.dart            # Adicionar projeto
-├── edit_project_screen.dart           # Editar projeto
-├── models/
-│   ├── project.dart                   # Modelo de dados do projeto
-│   └── project.g.dart                 # Gerado pelo Hive
-├── screens/
-│   ├── challenge_bot_screen.dart      # Tela do ChallengeBot
-│   └── project_details_screen.dart    # Detalhamento do projeto
-├── services/
-│   ├── auth_service.dart              # Serviço de autenticação
-│   ├── project_storage_service.dart   # Serviço de armazenamento
-│   └── cloud_sync_service.dart        # Sincronização com Firebase
-└── widgets/
-    ├── draggable_chatbot_button.dart  # Botão flutuante do chatbot
-    ├── profile_drawer.dart            # Menu lateral de perfil
-    ├── project_card.dart              # Card de projeto no carrossel
-    ├── project_carousel.dart          # Carrossel de projetos
-    ├── project_customization_card.dart # Card de projeto na área
-    ├── project_search_bar.dart        # Barra de busca
-    ├── expandable_filter_slider.dart  # Filtros expansíveis
-    └── modern_filter_panel.dart       # Painel de filtros (legado)
-```
+### **Integrações Futuras**
+- **OpenAI API**: Para funcionalidades de IA
+- **Google Analytics**: Análise de uso
+- **Push Notifications**: Notificações em tempo real
 
-## 🔧 Configurações Avançadas
+## 🎨 Design e UX
 
-### Firebase
-- Configure o projeto no [Firebase Console](https://console.firebase.google.com)
-- Ative Authentication e Firestore
-- Configure as regras de segurança
+### **Paleta de Cores**
+- **Primária**: Azul (#4facfe)
+- **Secundária**: Roxo (#667eea)
+- **Fundo**: Preto/Branco
+- **Acentos**: Verde, Laranja, Vermelho
 
-### Hive
-- Os adapters são gerados automaticamente
-- Dados são armazenados localmente para funcionamento offline
-- Sincronização automática com Firebase quando online
+### **Tipografia**
+- **Títulos**: Roboto Bold
+- **Corpo**: Roboto Regular
+- **Tamanhos**: 12px - 32px
 
-### Gemini AI
-- Configure sua API key no serviço de autenticação
-- Ajuste os prompts conforme necessário
-- Monitore o uso da API
-
-## 📊 Funcionalidades de Dados
-
-### Modelo de Projeto
-```dart
-class Project {
-  String id;                    // ID único
-  String name;                  // Nome do projeto
-  String category;              // Categoria
-  double rating;                // Avaliação
-  int interactions;             // Número de interações
-  String unit;                  // Unidade responsável
-  String status;                // Status atual
-  bool isNew;                   // Projeto novo
-  bool isFavorited;             // Favoritado
-  String responsibleArea;       // Área responsável
-  String responsiblePerson;     // Pessoa responsável
-  String technology;            // Tecnologia utilizada
-  String description;           // Descrição
-  DateTime estimatedCompletionDate; // Data estimada
-  DateTime criticalDate;        // Data crítica
-  String? ownerUserId;          // ID do proprietário
-}
-```
-
-### Filtros Disponíveis
-- **Categoria**: Inovação, Pesquisa, Desenvolvimento, Melhoria
-- **Status**: Em Andamento, Finalizado, Pendente, Cancelado
-- **Data**: Mais Próxima, Mais Distante, Recente, Antiga
-- **Favoritos**: Apenas projetos marcados como favoritos
-- **Busca**: Por nome, descrição ou tecnologia
-
-## 🎯 Casos de Uso
-
-### Para Gestores
-- Visualizar todos os projetos em andamento
-- Filtrar por categoria e status
-- Acompanhar prazos e responsáveis
-- Obter insights do ChallengeBot
-
-### Para Desenvolvedores
-- Gerenciar projetos técnicos
-- Acompanhar tecnologias utilizadas
-- Organizar por favoritos
-- Detalhar informações técnicas
-
-### Para Equipes
-- Colaborar em projetos
-- Compartilhar informações
-- Acompanhar progresso
-- Comunicar via ChallengeBot
-
-## 🔒 Segurança
-
-- **Autenticação obrigatória** para todas as funcionalidades
-- **Dados criptografados** localmente com Hive
-- **Sincronização segura** com Firebase
-- **Validação de entrada** em todos os formulários
-- **Logout automático** em caso de erro de autenticação
-
-## 🚀 Performance
-
-- **Carregamento otimizado** com lazy loading
-- **Cache local** para funcionamento offline
-- **Sincronização inteligente** apenas quando necessário
-- **Interface responsiva** com animações suaves
-- **Memória otimizada** com disposição adequada de recursos
-
-## 🐛 Solução de Problemas
-
-### Erro de Compilação
-```bash
-flutter clean
-flutter pub get
-flutter packages pub run build_runner build
-```
-
-### Erro de Firebase
-- Verifique se o `google-services.json` está correto
-- Confirme se o projeto Firebase está ativo
-- Verifique as regras de segurança do Firestore
-
-### Erro de Hive
-```bash
-flutter packages pub run build_runner build --delete-conflicting-outputs
-```
-
-### APK não gera
-- Verifique se o Android SDK está configurado
-- Execute `flutter doctor` para diagnosticar problemas
-- Teste primeiro com `flutter build apk --debug`
+### **Animações**
+- Transições suaves entre telas
+- Animações de entrada dos elementos
+- Efeitos de hover e toque
+- Tela de splash animada
 
 ## 📈 Roadmap Futuro
 
-- [ ] Notificações push
-- [ ] Relatórios em PDF
-- [ ] Integração com calendário
-- [ ] Chat em tempo real
-- [ ] Dashboard de métricas
+### **Versão 2.0**
+- [ ] Integração com IA para sugestões de projetos
+- [ ] Colaboração em tempo real
+- [ ] Relatórios e analytics
 - [ ] Exportação de dados
-- [ ] Modo escuro
-- [ ] Suporte a múltiplos idiomas
 
-## 👥 Contribuição
+### **Versão 3.0**
+- [ ] Integração com ferramentas de desenvolvimento
+- [ ] API pública
+- [ ] Web app
+- [ ] Integração com calendários
+
+## 🤝 Contribuição
 
 1. Fork o projeto
 2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
@@ -321,13 +246,28 @@ flutter packages pub run build_runner build --delete-conflicting-outputs
 
 Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
 
-## 📞 Suporte
+## 👥 Equipe de Desenvolvimento
 
-Para suporte e dúvidas:
-- Abra uma issue no repositório
-- Entre em contato com a equipe de desenvolvimento
-- Consulte a documentação do Flutter
+- **Desenvolvedor Principal**: [Seu Nome]
+- **Designer UX/UI**: [Nome do Designer]
+- **Analista de Sistemas**: [Nome do Analista]
+
+## 📞 Contato
+
+- **Email**: seu.email@exemplo.com
+- **LinkedIn**: [Seu LinkedIn]
+- **GitHub**: [Seu GitHub]
+
+## 🙏 Agradecimentos
+
+- Flutter Team pelo framework incrível
+- Firebase pela infraestrutura robusta
+- Comunidade Flutter pelo suporte
+- Professores e orientadores pelo conhecimento compartilhado
 
 ---
 
-**Desenvolvido com ❤️ usando Flutter e Firebase**
+<div align="center">
+  <p>Desenvolvido com ❤️ usando Flutter</p>
+  <p>© 2024 Challenge Vision. Todos os direitos reservados.</p>
+</div>

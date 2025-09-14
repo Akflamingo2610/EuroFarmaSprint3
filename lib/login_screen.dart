@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:challenge_vision/services/auth_service.dart';
 import 'package:challenge_vision/services/project_storage_service.dart';
+import 'package:challenge_vision/splash_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -64,9 +65,13 @@ class _LoginScreenState extends State<LoginScreen> {
         }
       }
 
-      // Navegar para a home
+      // Navegar para a splash screen
       if (mounted) {
-        Navigator.of(context).pushReplacementNamed('/home');
+        Navigator.of(context).pushReplacement(
+          MaterialPageRoute(
+            builder: (context) => const SplashScreen(),
+          ),
+        );
       }
     } catch (e) {
       if (mounted) {

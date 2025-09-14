@@ -1,7 +1,8 @@
 import 'package:firebase_auth/firebase_auth.dart';
+import 'firebase_service.dart';
 
 class AuthService {
-  final FirebaseAuth _auth = FirebaseAuth.instance;
+  FirebaseAuth get _auth => FirebaseService.instance.auth;
 
   // Stream do usuário atual
   Stream<User?> get authStateChanges => _auth.authStateChanges();

@@ -39,6 +39,7 @@ class _HomeScreenState extends State<HomeScreen> {
     _loadProjects(); // Carregar projetos ao iniciar a tela
   }
 
+
   Future<void> _loadProjects() async {
     print('🔄 HOME: Carregando projetos...');
     

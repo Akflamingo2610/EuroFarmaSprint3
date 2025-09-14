@@ -81,7 +81,7 @@ class _ProjectCarouselState extends State<ProjectCarousel> {
     return Column(
       children: [
         SizedBox(
-          height: isDesktop ? null : 315, // Altura fixa apenas para mobile/tablet
+          height: isDesktop ? null : 350, // Altura ajustada para os novos cards compactos
           child: widget.filteredProjects.isEmpty
               ? Center(
                   child: Column(
